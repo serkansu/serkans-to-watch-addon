@@ -11890,6 +11890,42 @@
   ],
   "series": [
     {
+      "id": "tmdb254630",
+      "imdb": "tt32375763",
+      "title": "12 12 12",
+      "year": "2026",
+      "type": "show",
+      "poster": "https://images.metahub.space/poster/small/tt32375763/img",
+      "imdbRating": 0.0,
+      "rt": 0,
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "directors": [],
+      "cast": [
+        "Anthony Mackie",
+        "Jamie Dornan",
+        "Julius Feldmeier"
+      ],
+      "writers": [
+        "Dudi Appleton",
+        "Jim Keeble"
+      ],
+      "overview": "Three intertwined timelines follow the planning and execution of a daring heist in Zurich and its aftermath as an FBI agent pursues a master criminal across Europe.",
+      "status": "to_watch",
+      "comments": [
+        {
+          "text": "Grok film radarı (uyum 5/5, Apple TV, çıkış 13.11.2026): Zekâ ve planlamayla çözülen heist gerilimi, Mackie ve Dornan ile yetkinlik odaklı cat-mouse. Otomatik eklendi (uyum ≥ 4, Serkan 12 Ara: DNA'ya göre persona karar verir).",
+          "watchedBy": "ss",
+          "date": "12/12/26",
+          "kaynak": "Grok SOS GÖREV G1 2026-12-12"
+        }
+      ],
+      "cineselectRating": 150
+    },
+    {
       "id": "tmdb276842",
       "imdb": "tt3012698",
       "title": "Olive Kitteridge",
