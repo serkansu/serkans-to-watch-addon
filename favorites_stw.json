@@ -1,6 +1,42 @@
 {
   "movies": [
     {
+      "id": "tmdb50839",
+      "imdb": "tt1615147",
+      "title": "Margin Call",
+      "year": "2011",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/small/tt1615147/img",
+      "imdbRating": 7.1,
+      "rt": 0,
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "directors": [
+        "J.C. Chandor"
+      ],
+      "cast": [
+        "Zachary Quinto",
+        "Stanley Tucci",
+        "Kevin Spacey"
+      ],
+      "writers": [
+        "J.C. Chandor"
+      ],
+      "overview": "Follows the key people at an investment bank over a 24-hour period during the early stages of the 2008 financial crisis.",
+      "status": "to_watch",
+      "comments": [
+        {
+          "text": "Grok film radarı (uyum 5/5, çeşitli, çıkış 21.10.2011): Gerçek olay temelli sistem eleştirisi ve yetkinlik gerilimi, finansal kriz 24 saat. Otomatik eklendi (uyum ≥ 4, Serkan 12 Ara: DNA'ya göre persona karar verir).",
+          "watchedBy": "ss",
+          "date": "12/12/26",
+          "kaynak": "Grok SOS GÖREV G1 2026-12-12"
+        }
+      ],
+      "cineselectRating": 167
+    },
+    {
       "id": "tmdb310307",
       "imdb": "tt4276820",
       "title": "The Founder",
