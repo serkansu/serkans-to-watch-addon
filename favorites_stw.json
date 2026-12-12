@@ -1,6 +1,45 @@
 {
   "movies": [
     {
+      "id": "tmdb9008",
+      "imdb": "tt0140352",
+      "title": "The Insider",
+      "year": "1999",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/small/tt0140352/img",
+      "imdbRating": 7.8,
+      "rt": 0,
+      "genres": [
+        "Biography",
+        "Drama",
+        "History"
+      ],
+      "directors": [
+        "Michael Mann"
+      ],
+      "cast": [
+        "Russell Crowe",
+        "Al Pacino",
+        "Christopher Plummer"
+      ],
+      "writers": [
+        "Marie Brenner",
+        "Eric Roth",
+        "Michael Mann"
+      ],
+      "overview": "A research chemist comes under personal and professional attack when he decides to appear in a 60 Minutes exposé on Big Tobacco.",
+      "status": "to_watch",
+      "comments": [
+        {
+          "text": "Gerçek olay + sistem eleştirisi damarı; DNA uyumu yüksek (competence thriller, Billion Dollar Code/Kongre ilgisi). Boris seçti, Serkan seçmedi.",
+          "watchedBy": "ss",
+          "date": "12/12/26",
+          "kaynak": "Sky JANUS 2026-11-15_16-55_chatgpt_SOS_film-dna-janus-regresyonu + Boris DNA süzgeci 12 Ara"
+        }
+      ],
+      "cineselectRating": 161
+    },
+    {
       "id": "tmdb220289",
       "imdb": "tt2866360",
       "title": "Coherence",
