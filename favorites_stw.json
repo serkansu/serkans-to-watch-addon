@@ -447,44 +447,6 @@
       "cineselectRating": 156
     },
     {
-      "id": "tmdb10778",
-      "imdb": "tt0243133",
-      "title": "The Man Who Wasn't There",
-      "year": "2001",
-      "type": "movie",
-      "poster": "https://images.metahub.space/poster/small/tt0243133/img",
-      "imdbRating": 7.5,
-      "rt": 0,
-      "genres": [
-        "Crime",
-        "Drama"
-      ],
-      "directors": [
-        "Joel Coen",
-        "Ethan Coen"
-      ],
-      "cast": [
-        "Billy Bob Thornton",
-        "Frances McDormand",
-        "Michael Badalucco"
-      ],
-      "writers": [
-        "Joel Coen",
-        "Ethan Coen"
-      ],
-      "overview": "A laconic, chain-smoking barber blackmails his wife's boss and lover for money to invest in dry cleaning, but his plan goes terribly wrong.",
-      "status": "to_watch",
-      "comments": [
-        {
-          "text": "Three Billboards: Stremio 12 listesi (Sky önerisi, Serkan 'hepsini ekleyeceğim' 11 Ara).",
-          "watchedBy": "ss",
-          "date": "12/12/26",
-          "kaynak": "Sky JANUS 2026-12-11_23-29_chatgpt_SOS_three-billboards-stremio-12"
-        }
-      ],
-      "cineselectRating": 155
-    },
-    {
       "id": "tmdb9701",
       "imdb": "tt0395972",
       "title": "North Country",
