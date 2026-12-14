@@ -1,6 +1,40 @@
 {
   "movies": [
     {
+      "id": "tmdb1473784",
+      "imdb": "tt36770512",
+      "title": "Bunker",
+      "year": "2026",
+      "type": "movie",
+      "poster": "https://live.metahub.space/poster/small/tt36770512/img",
+      "imdbRating": 6.3,
+      "rt": 0,
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "directors": [
+        "Florian Zeller"
+      ],
+      "cast": [
+        "Javier Bardem",
+        "Penélope Cruz",
+        "Stephen Graham"
+      ],
+      "writers": [],
+      "overview": "When an architect accepts a morally ambiguous project — building a survivalist bunker for a tech billionaire — his wife of 17 years begins to question their relationship.",
+      "status": "to_watch",
+      "comments": [
+        {
+          "text": "Grok film radarı (uyum 4/5, sinema, çıkış 11.12.2026): Mimar milyarder için bunker tasarlayınca evliliği ve ahlakı sorgulanır; psikolojik gerilim ve sistem eleştirisi. Otomatik eklendi (uyum ≥ 4, Serkan 12 Ara: DNA'ya göre persona karar verir).",
+          "watchedBy": "ss",
+          "date": "14/12/26",
+          "kaynak": "Grok SOS GÖREV G1 2026-12-14"
+        }
+      ],
+      "cineselectRating": 172
+    },
+    {
       "id": "tmdb457962",
       "imdb": "tt1386691",
       "title": "Shimmer Lake",
