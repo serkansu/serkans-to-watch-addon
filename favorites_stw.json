@@ -1,6 +1,43 @@
 {
   "movies": [
     {
+      "id": "tmdb457962",
+      "imdb": "tt1386691",
+      "title": "Shimmer Lake",
+      "year": "2017",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/small/tt1386691/img",
+      "imdbRating": 6.3,
+      "rt": 0,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Crime"
+      ],
+      "directors": [
+        "Oren Uziel"
+      ],
+      "cast": [
+        "Benjamin Walker",
+        "Rainn Wilson",
+        "Stephanie Sigman"
+      ],
+      "writers": [
+        "Oren Uziel"
+      ],
+      "overview": "An inventive crime thriller told backwards reversing day by day through a week following a local sheriff's quest to unlock the mystery of three small-town criminals and a bank heist gone wrong.",
+      "status": "to_watch",
+      "comments": [
+        {
+          "text": "Grok film radarı (uyum 4/5, Netflix, çıkış -): Küçük kasaba banka soygunu geriye doğru anlatılır; Fargo tarzı kara mizah ve gerilim. Otomatik eklendi (uyum ≥ 4, Serkan 12 Ara: DNA'ya göre persona karar verir).",
+          "watchedBy": "ss",
+          "date": "14/12/26",
+          "kaynak": "Grok SOS GÖREV G1 2026-12-14"
+        }
+      ],
+      "cineselectRating": 171
+    },
+    {
       "id": "tmdb891",
       "imdb": "tt0074119",
       "title": "All the President's Men",
