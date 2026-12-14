@@ -1,6 +1,45 @@
 {
   "movies": [
     {
+      "id": "tmdb891",
+      "imdb": "tt0074119",
+      "title": "All the President's Men",
+      "year": "1976",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/small/tt0074119/img",
+      "imdbRating": 7.9,
+      "rt": 0,
+      "genres": [
+        "Drama",
+        "History",
+        "Thriller"
+      ],
+      "directors": [
+        "Alan J. Pakula"
+      ],
+      "cast": [
+        "Dustin Hoffman",
+        "Robert Redford",
+        "Jack Warden"
+      ],
+      "writers": [
+        "Carl Bernstein",
+        "Bob Woodward",
+        "William Goldman"
+      ],
+      "overview": "\"The Washington Post\" reporters Bob Woodward and Carl Bernstein uncover the details of the Watergate scandal that leads to President Richard Nixon's resignation.",
+      "status": "to_watch",
+      "comments": [
+        {
+          "text": "Grok film radarı (uyum 5/5, Prime, çıkış -): Woodward ve Bernstein Watergate'i çözer; gerçek olay, sistem eleştirisi, yetkin gazetecilik. Otomatik eklendi (uyum ≥ 4, Serkan 12 Ara: DNA'ya göre persona karar verir).",
+          "watchedBy": "ss",
+          "date": "14/12/26",
+          "kaynak": "Grok SOS GÖREV G1 2026-12-14"
+        }
+      ],
+      "cineselectRating": 170
+    },
+    {
       "id": "tmdb290250",
       "imdb": "tt3799694",
       "title": "The Nice Guys",
