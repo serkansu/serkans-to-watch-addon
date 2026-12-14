@@ -1,6 +1,44 @@
 {
   "movies": [
     {
+      "id": "tmdb290250",
+      "imdb": "tt3799694",
+      "title": "The Nice Guys",
+      "year": "2016",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/small/tt3799694/img",
+      "imdbRating": 7.4,
+      "rt": 0,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Crime"
+      ],
+      "directors": [
+        "Shane Black"
+      ],
+      "cast": [
+        "Russell Crowe",
+        "Ryan Gosling",
+        "Angourie Rice"
+      ],
+      "writers": [
+        "Shane Black",
+        "Anthony Bagarozzi"
+      ],
+      "overview": "In 1970s Los Angeles, a mismatched pair of private eyes investigate a missing girl and the mysterious death of a porn star.",
+      "status": "to_watch",
+      "comments": [
+        {
+          "text": "Grok film radarı (uyum 5/5, Netflix, çıkış -): 1970'ler LA'sında iki uyumsuz dedektif kayıp kızı arar; kara mizah, yetkinlik ve rastlantı zinciri. Otomatik eklendi (uyum ≥ 4, Serkan 12 Ara: DNA'ya göre persona karar verir).",
+          "watchedBy": "ss",
+          "date": "14/12/26",
+          "kaynak": "Grok SOS GÖREV G1 2026-12-14"
+        }
+      ],
+      "cineselectRating": 169
+    },
+    {
       "id": "tmdb395834",
       "imdb": "tt5362988",
       "title": "Wind River",
