@@ -1,6 +1,43 @@
 {
   "movies": [
     {
+      "id": "tmdb241848",
+      "imdb": "tt2980592",
+      "title": "The Guest",
+      "year": "2014",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/small/tt2980592/img",
+      "imdbRating": 6.7,
+      "rt": 0,
+      "genres": [
+        "Action",
+        "Mystery",
+        "Thriller"
+      ],
+      "directors": [
+        "Adam Wingard"
+      ],
+      "cast": [
+        "Dan Stevens",
+        "Sheila Kelley",
+        "Maika Monroe"
+      ],
+      "writers": [
+        "Simon Barrett"
+      ],
+      "overview": "A soldier introduces himself to the Peterson family, claiming to be a friend of their son who died in action. After the young man is welcomed into their home, a series of accidental deaths seem to be connected to his presence.",
+      "status": "to_watch",
+      "comments": [
+        {
+          "text": "Serkan 14 Ara Flash'la: 'Bunu izlenecekler listesine eklesin' (Adam Wingard).",
+          "watchedBy": "ss",
+          "date": "2026-12-14",
+          "kaynak": "Flash TESS NOT 14 Ara (Boris CC işledi 15 Ara)"
+        }
+      ],
+      "cineselectRating": 173
+    },
+    {
       "id": "tmdb1473784",
       "imdb": "tt36770512",
       "title": "Bunker",
