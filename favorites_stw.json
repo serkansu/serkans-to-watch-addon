@@ -1,6 +1,45 @@
 {
   "movies": [
     {
+      "id": "tmdb1288069",
+      "imdb": "tt6262770",
+      "title": "Tenzing",
+      "year": "2026",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/small/tt6262770/img",
+      "imdbRating": 7.7,
+      "rt": 0,
+      "genres": [
+        "Adventure",
+        "Biography",
+        "Drama"
+      ],
+      "directors": [
+        "Jennifer Peedom"
+      ],
+      "cast": [
+        "Genden Phuntsok",
+        "Tom Hiddleston",
+        "Willem Dafoe"
+      ],
+      "writers": [
+        "Luke Davies",
+        "Jennifer Peedom",
+        "Ed Douglas"
+      ],
+      "overview": "The untold and inspiring tale of one of the most important mountain climbers in history who, with Edmund Hillary, became the first person to reach the summit of Mount Everest.",
+      "status": "to_watch",
+      "comments": [
+        {
+          "text": "Serkan istedi (21 Ara)",
+          "watchedBy": "ss",
+          "date": "21/12/26",
+          "kaynak": "Skyler JANUS 2026-12-21_17-35_chatgpt_SOS_izlenecekler"
+        }
+      ],
+      "cineselectRating": 178
+    },
+    {
       "id": "tmdb1058424",
       "imdb": "tt27369017",
       "title": "Hope",
