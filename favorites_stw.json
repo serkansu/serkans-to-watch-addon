@@ -1,6 +1,43 @@
 {
   "movies": [
     {
+      "id": "tmdb1058424",
+      "imdb": "tt27369017",
+      "title": "Hope",
+      "year": "2026",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/small/tt27369017/img",
+      "imdbRating": 6.9,
+      "rt": 0,
+      "genres": [
+        "Action",
+        "Drama",
+        "Horror"
+      ],
+      "directors": [
+        "Na Hong-jin"
+      ],
+      "cast": [
+        "Hwang Jung-min",
+        "Zo In-sung",
+        "Hoyeon"
+      ],
+      "writers": [
+        "Na Hong-jin"
+      ],
+      "overview": "A mysterious discovery is made on the outskirts of the remote harbor town. The residents find themselves in a desperate fight for survival against something they have never encountered before.",
+      "status": "to_watch",
+      "comments": [
+        {
+          "text": "Devrim önerdi (Kore yapımı). Yıl teyitsiz: 2026 yapımı seçildi",
+          "watchedBy": "ss",
+          "date": "21/12/26",
+          "kaynak": "Skyler JANUS 2026-12-21_17-31_chatgpt_SOS_hope-film"
+        }
+      ],
+      "cineselectRating": 177
+    },
+    {
       "id": "tmdb119283",
       "imdb": "tt1904996",
       "title": "Parker",
