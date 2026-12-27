@@ -1,6 +1,42 @@
 {
   "movies": [
     {
+      "id": "tmdb1755291",
+      "imdb": "tt44766123",
+      "title": "Naza",
+      "year": "2026",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/small/tt44766123/img",
+      "imdbRating": 7.9,
+      "rt": 0,
+      "genres": [
+        "Documentary",
+        "War"
+      ],
+      "directors": [
+        "Yuval Abraham",
+        "Rachel Szor"
+      ],
+      "cast": [
+        "Yuval Abraham"
+      ],
+      "writers": [
+        "Yuval Abraham",
+        "Rachel Szor"
+      ],
+      "overview": "Filmed at night from Tel Aviv rooftops, this investigative documentary examines the civilian casualties of Israel's military operations in Gaza and the systems behind targeted killings of Palestinians.",
+      "status": "to_watch",
+      "comments": [
+        {
+          "text": "Serkan istedi (21 Ara)",
+          "watchedBy": "ss",
+          "date": "21/12/26",
+          "kaynak": "Skyler JANUS 2026-12-21_17-35_chatgpt_SOS_izlenecekler"
+        }
+      ],
+      "cineselectRating": 181
+    },
+    {
       "id": "tmdb1248832",
       "imdb": "tt31450459",
       "title": "Digger",
