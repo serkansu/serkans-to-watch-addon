@@ -1,6 +1,44 @@
 {
   "movies": [
     {
+      "id": "tmdb1248832",
+      "imdb": "tt31450459",
+      "title": "Digger",
+      "year": "2026",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/small/tt31450459/img",
+      "imdbRating": 0.0,
+      "rt": 0,
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "directors": [
+        "Alejandro G. Iñárritu"
+      ],
+      "cast": [
+        "Tom Cruise",
+        "Riz Ahmed",
+        "Aetheria Angel"
+      ],
+      "writers": [
+        "Sabina Berman",
+        "Alexander Dinelaris",
+        "Nicolás Giacobone"
+      ],
+      "overview": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
+      "status": "to_watch",
+      "comments": [
+        {
+          "text": "Serkan istedi (21 Ara)",
+          "watchedBy": "ss",
+          "date": "21/12/26",
+          "kaynak": "Skyler JANUS 2026-12-21_17-35_chatgpt_SOS_izlenecekler"
+        }
+      ],
+      "cineselectRating": 180
+    },
+    {
       "id": "tmdb1400837",
       "imdb": "tt36586020",
       "title": "Other Mommy",
