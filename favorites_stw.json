@@ -1,6 +1,38 @@
 {
   "movies": [
     {
+      "id": "tmdb687163",
+      "imdb": "tt12042730",
+      "title": "Project Hail Mary",
+      "year": "2026",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/small/tt12042730/img",
+      "imdbRating": 8.2,
+      "rt": 0,
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Sci-Fi"
+      ],
+      "directors": [
+        "Phil Lord",
+        "Christopher Miller"
+      ],
+      "cast": [
+        "Ryan Gosling",
+        "Sandra Hüller",
+        "James Ortiz"
+      ],
+      "writers": [
+        "Drew Goddard",
+        "Andy Weir"
+      ],
+      "overview": "A science teacher wakes up alone on a spaceship. As his memory returns, he uncovers a mission to stop a mysterious substance killing Earth's sun, and realizes that an unexpected friendship may be the key.",
+      "status": "to_watch",
+      "comments": [],
+      "cineselectRating": 183
+    },
+    {
       "id": "tt12345678",
       "imdb": "tt12345678",
       "title": "Capitalism vs. Socialism: A Soho Forum Debate",
