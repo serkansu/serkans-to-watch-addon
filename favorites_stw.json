@@ -33,31 +33,6 @@
       "cineselectRating": 183
     },
     {
-      "id": "tt12345678",
-      "imdb": "tt12345678",
-      "title": "Capitalism vs. Socialism: A Soho Forum Debate",
-      "year": "2019",
-      "type": "movie",
-      "poster": "",
-      "imdbRating": 0.0,
-      "rt": 0,
-      "genres": [],
-      "directors": [],
-      "cast": [],
-      "writers": [],
-      "overview": "",
-      "status": "to_watch",
-      "comments": [
-        {
-          "text": "Grok film radarı (uyum 5/5, sinema, çıkış 18.12.2026): bilimkurgu, yetkinlik gerilimi, uzayda sorun çözme Otomatik eklendi (uyum ≥ 4, Serkan 12 Ara: DNA'ya göre persona karar verir).",
-          "watchedBy": "ss",
-          "date": "28/12/26",
-          "kaynak": "Grok SOS GÖREV G1 2026-12-28"
-        }
-      ],
-      "cineselectRating": 182
-    },
-    {
       "id": "tmdb1755291",
       "imdb": "tt44766123",
       "title": "Naza",
